@@ -332,3 +332,6 @@ body.has-fx .copyright{color:#fff;background:rgba(0,0,0,.6);border-radius:6px;pa
 @media (max-width:600px){.founder{font-size:12px}.founder{gap:12px}}
 #log .msg{touch-action:pan-y;transition:transform .15s}
 #log .msg.swiping{box-shadow:-4px 0 0 var(--red)}
+.dev-back{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap}
+.dev-back h3{margin:0}
+.vendor-row.tool{display:flex;justify-content:space-between;align-items:center;gap:.75rem}.vendor-row.tool>button{flex:none}
