@@ -118,8 +118,8 @@ body.chat-page .log{flex:1;height:auto;min-height:0;margin-bottom:8px}
 body.chat-page .typing{margin:-6px 0 2px;flex:none}
 body.chat-page .side{position:static;height:auto;min-height:0;max-height:none}
 /* Emoji picker and name suggestions float above the message box */
-body.chat-page .chat-col .emojis,body.chat-page .chat-col .suggest{position:absolute;left:0;bottom:54px;z-index:4;width:min(100%,440px);max-height:min(220px,45%);overflow-y:auto;margin:0;padding:8px;background:#111;border:1px solid var(--red);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.6)}
-body.chat-page .chat-col .emojis[hidden],body.chat-page .chat-col .suggest[hidden]{display:none}
+body.chat-page .chat-col .emojis{position:absolute;left:0;bottom:54px;z-index:4;width:min(100%,440px);max-height:min(220px,45%);overflow-y:auto;margin:0;padding:8px;background:#111;border:1px solid var(--red);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+body.chat-page .chat-col .emojis[hidden]{display:none}
 @media (max-width:800px){
   body.chat-page main{padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
   body.chat-page .chat-wrap{gap:6px}
@@ -256,3 +256,18 @@ body.chat-page main{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
 .gps-pill{position:fixed;left:8px;bottom:calc(3px + env(safe-area-inset-bottom));font-size:11px;padding:2px 8px;z-index:3}
 .flyer a{color:#7cc0ff}
 .dm-alert{position:fixed;top:6px;left:50%;transform:translateX(-50%);z-index:20;max-width:92vw;white-space:normal;box-shadow:0 6px 20px rgba(0,0,0,.6)}
+.left{grid-area:1/1;justify-self:start;display:flex;align-items:center;gap:8px;min-width:0}
+.leads{display:flex;gap:16px;justify-content:flex-end}
+@media (max-width:600px){.leads{gap:10px;flex-wrap:wrap}}
+.inbox-btn{position:relative;flex:none;padding:8px 10px}
+.inbox-btn .count{position:absolute;top:-6px;right:-6px;background:var(--red);color:#fff;border-radius:999px;font-size:11px;padding:0 6px}
+.inbox{width:min(94vw,460px);max-height:84dvh;overflow-y:auto}
+.inbox-row{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;text-align:left;white-space:normal;margin-bottom:6px;font-weight:400}
+.inbox-row.fresh{border-color:var(--red);background:rgba(230,0,0,.12)}
+.spot{outline:2px solid #ffc933;outline-offset:4px;border-radius:6px}
+.inbox-btn{order:2}
+@media (max-width:600px){.dm-alert{top:calc(104px + env(safe-area-inset-top));width:max-content}.inbox-btn{padding:8px}.left{gap:5px}}
+/* Tag suggestions sit in their own row, so they never cover what you are typing */
+body.chat-page .chat-col .suggest{flex:none;flex-wrap:nowrap;overflow-x:auto;margin:0 0 6px;padding-bottom:4px}
+body.chat-page .chat-col .suggest button{flex:none}
+body.chat-page .chat-col .suggest[hidden]{display:none}
