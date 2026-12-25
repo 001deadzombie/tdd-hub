@@ -247,3 +247,11 @@ body.chat-page main{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
 @media (hover:hover) and (pointer:fine){.msg:hover .hover-bar,.msg:focus-within .hover-bar{display:flex}}
 @media (min-width:801px){body.chat-page .side{align-self:flex-start}}
 @media (hover:hover) and (pointer:fine){.msg{border-radius:6px}.msg:hover{background-color:rgba(255,255,255,.05)}}
+.grid .flyer img{aspect-ratio:3/4;object-fit:contain;background:#000}
+.flyer h3{margin:8px 0 2px}
+.checkin{margin:8px 0}
+.map{width:100%;height:340px;border:0;border-radius:8px;margin-bottom:8px}
+.sharer{margin-bottom:10px}
+.sharer .btn{margin-top:4px}
+.gps-pill{position:fixed;left:8px;bottom:calc(3px + env(safe-area-inset-bottom));font-size:11px;padding:2px 8px;z-index:3}
+.flyer a{color:#7cc0ff}
