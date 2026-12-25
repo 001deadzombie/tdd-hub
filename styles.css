@@ -308,3 +308,11 @@ details[open]>:not(summary){animation:rise .2s ease-out}
 .room-tabs .count[hidden]{display:none}
 @media (max-width:600px){.room-tabs button{flex:1;font-size:14px;padding:6px 8px}}
 dialog.ask{max-width:360px;text-align:center}
+/* Only writing can be highlighted and copied: never buttons, menus, headings or pictures. */
+:root{color-scheme:dark}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,.pre,.pre *,.link,.code,.code *{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+img,button,a{-webkit-user-drag:none}
+button,summary,nav{-webkit-user-select:none;user-select:none}
+/* On phones a hold on a chat message opens its menu (it has Copy text). */
+@media (pointer:coarse){.msg .pre,.msg .pre *,.msg-line .pre,.msg-line .pre *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}}
