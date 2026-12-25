@@ -330,3 +330,5 @@ dialog.easy a.btn{display:block;width:100%;box-sizing:border-box;margin:10px 0 0
 body.has-fx .copyright{color:#fff;background:rgba(0,0,0,.6);border-radius:6px;padding:2px 6px}
 .auth .setup{width:100%;margin:10px 0;padding:14px;font-size:18px;white-space:normal}
 @media (max-width:600px){.founder{font-size:12px}.founder{gap:12px}}
+#log .msg{touch-action:pan-y;transition:transform .15s}
+#log .msg.swiping{box-shadow:-4px 0 0 var(--red)}
