@@ -357,3 +357,4 @@ body.kb.chat-page main{padding-top:4px;padding-bottom:6px}
 }
 @media (max-width:600px){.room-tabs button{white-space:normal;line-height:1.1}}
 @media (max-width:360px){.founder{font-size:10px;gap:8px}header{padding-left:6px;padding-right:6px}}
+.post.pinned{border-color:var(--red);box-shadow:0 0 0 1px var(--red)}
