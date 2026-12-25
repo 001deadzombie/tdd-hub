@@ -1,0 +1,8 @@
+Copyright (c) 2026 Sean Madden. All rights reserved.
+
+Team Defiant Decibels Hub, including its source code, database scripts and design,
+may not be copied, modified, redistributed, hosted or used to make another product
+without written permission from Sean Madden.
+
+Third-party files (such as those in vendor/ and supabase.js) keep their own licenses.
+The Team Defiant Decibels name and logo belong to their owners.
