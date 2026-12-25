@@ -9,8 +9,23 @@ self.addEventListener("fetch", e => {
     return res;
   }).catch(() => caches.match(e.request, { ignoreSearch: true })));
 });
-// Tapping a ping brings the hub to the front.
+// A notification sent by the server, shown even when the hub is closed.
+self.addEventListener("push", e => {
+  let d = {};
+  try { d = e.data.json(); } catch {}
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(list => {
+    // Already looking at the hub: it shows its own alerts. (Apple requires one for every push.)
+    if (!/iPhone|iPad|Macintosh/.test(navigator.userAgent) && list.some(c => c.focused && c.visibilityState === "visible")) return;
+    return self.registration.showNotification(d.title || "Team Defiant Decibels Hub", { body: d.body || "", tag: d.tag, icon: "icon-192.png", badge: "icon-192.png" });
+  }));
+});
+// Tapping one brings the hub to the front, at what it was about.
 self.addEventListener("notificationclick", e => {
   e.notification.close();
-  e.waitUntil(self.clients.matchAll({ type: "window" }).then(list => list.length ? list[0].focus() : self.clients.openWindow("./")));
+  const go = e.notification.tag || "";
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(list => {
+    if (!list.length) return self.clients.openWindow(`./?go=${encodeURIComponent(go)}`);
+    list[0].postMessage({ go });
+    return list[0].focus();
+  }));
 });
