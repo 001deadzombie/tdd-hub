@@ -318,3 +318,8 @@ button,summary,nav{-webkit-user-select:none;user-select:none}
 @media (pointer:coarse){.msg .pre,.msg .pre *,.msg-line .pre,.msg-line .pre *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}}
 .social{position:relative}
 .likers{position:absolute;bottom:100%;left:0;z-index:20;background:var(--card);border:1px solid var(--red);border-radius:8px;padding:8px 12px;max-height:200px;overflow:auto;box-shadow:0 4px 14px rgba(0,0,0,.6);pointer-events:none}
+dialog.easy{font-size:19px;line-height:1.45;text-align:center}
+dialog.easy button{display:block;width:100%;margin:10px 0 0;padding:16px;font-size:20px}
+dialog.easy .step{font-size:21px;font-weight:600;text-align:left}
+dialog.easy .small{font-size:13px;margin-bottom:0}
+.inbox-panel .turn-on{width:100%;margin:0 0 10px;padding:14px;font-size:18px}
