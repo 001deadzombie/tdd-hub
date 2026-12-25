@@ -323,3 +323,4 @@ dialog.easy button{display:block;width:100%;margin:10px 0 0;padding:16px;font-si
 dialog.easy .step{font-size:21px;font-weight:600;text-align:left}
 dialog.easy .small{font-size:13px;margin-bottom:0}
 .inbox-panel .turn-on{width:100%;margin:0 0 10px;padding:14px;font-size:18px}
+dialog.easy a.btn{display:block;width:100%;box-sizing:border-box;margin:10px 0 0;padding:16px;font-size:20px}
