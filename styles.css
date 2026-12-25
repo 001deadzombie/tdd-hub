@@ -335,3 +335,25 @@ body.has-fx .copyright{color:#fff;background:rgba(0,0,0,.6);border-radius:6px;pa
 .dev-back{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap}
 .dev-back h3{margin:0}
 .vendor-row.tool{display:flex;justify-content:space-between;align-items:center;gap:.75rem}.vendor-row.tool>button{flex:none}
+/* Phones: chat pages never scroll as a whole, only the messages do. */
+@media (pointer:coarse),(max-width:800px){
+  html:has(body.chat-page){overflow:hidden;overscroll-behavior:none}
+  body.chat-page{position:fixed;top:0;left:0;right:0;height:var(--app-h,100dvh);overscroll-behavior:none}
+  body.chat-page .log{overscroll-behavior:contain}
+}
+body.kb .copyright{display:none}
+body.kb.chat-page .side,body.kb.chat-page .banner,body.kb.chat-page .founder{display:none}
+body.kb.chat-page main{padding-top:4px;padding-bottom:6px}
+@media (max-width:600px){
+  /* Three chat tabs have to fit side by side, or the whole screen slides sideways. */
+  .room-tabs{gap:3px;min-width:0}
+  .room-tabs button{flex:1 1 auto;min-width:0;font-size:12px;padding:6px 4px;border-left-width:3px;overflow:hidden}
+  .room-tabs button .count{margin-left:4px}
+}
+@media (pointer:coarse),(max-width:800px){
+  html:has(body.chat-page),body.chat-page{overflow:clip}
+  body.chat-page main,body.chat-page .chat-wrap,body.chat-page .chat-col{min-width:0;overflow-x:clip}
+  body.chat-page #toast{bottom:auto;top:12px;width:max-content;max-width:calc(100% - 24px)}
+}
+@media (max-width:600px){.room-tabs button{white-space:normal;line-height:1.1}}
+@media (max-width:360px){.founder{font-size:10px;gap:8px}header{padding-left:6px;padding-right:6px}}
