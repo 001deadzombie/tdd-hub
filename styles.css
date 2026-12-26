@@ -371,3 +371,10 @@ fieldset.leaders{border:1px solid var(--line);border-radius:8px;margin:0 0 12px;
 .vendor-row.pass{display:block}.pass-buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}.pass-buttons select{width:auto;margin:0;padding:6px}.pass-buttons button{margin-top:0}
 
 form.dm-row{position:relative}.thread .media{display:block;max-width:100%;max-height:240px;border-radius:8px;margin-top:4px}.thread audio.media{width:100%}.thread .media.sticker{max-height:120px}.seen{font-size:12px;text-align:right}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.picks button{margin:0;padding:14px 8px;font-size:17px}
+.wire-pic{margin:0 0 16px;text-align:center}
+.wire-pic .zoom{display:block;width:100%;max-width:440px;margin:0 auto;padding:0;background:none;border:0}
+.wire-pic .zoom img{display:block;width:100%;height:auto;border-radius:8px}
+.wire-pic figcaption{margin:8px 0;font-size:16px;text-align:left}
+a.btn.quiet{background:none;border:1px solid var(--line)}
