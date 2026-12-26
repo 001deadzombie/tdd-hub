@@ -361,3 +361,8 @@ body.kb.chat-page main{padding-top:4px;padding-bottom:6px}
 dialog.menu.at{position:fixed;margin:0;box-sizing:border-box;width:max-content;max-width:min(290px,calc(100vw - 16px));max-height:calc(100dvh - 16px);overflow-y:auto;padding:10px}
 .tour-extra button{display:block;width:100%;margin:8px 0;padding:14px;font-size:18px}
 dialog.easy ol{margin:0;padding-left:26px;text-align:left}
+.founder b.tone-gold{color:#ffc933}.founder b.tone-purple{color:#b26bff}.founder b.tone-blue{color:#3ea6ff}.founder b.tone-red{color:#ff4d4d}.founder b.tone-green{color:#35d06a}.founder b.tone-orange{color:#ff9a2e}.founder b.tone-white{color:#fff}
+fieldset.leaders{border:1px solid var(--line);border-radius:8px;margin:0 0 12px;padding:10px;min-width:0}
+.leader-row{display:grid;grid-template-columns:1fr 1fr 150px 110px;gap:0 8px;border-bottom:1px solid var(--line);padding:8px 0;margin-bottom:4px}
+.leader-moves{grid-column:1/-1;display:flex;gap:8px}
+@media (max-width:600px){.leader-row{grid-template-columns:1fr 1fr}}
