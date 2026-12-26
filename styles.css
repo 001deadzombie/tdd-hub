@@ -370,4 +370,4 @@ fieldset.leaders{border:1px solid var(--line);border-radius:8px;margin:0 0 12px;
 .ask-dev{margin:0 0 12px;border:2px solid var(--red);border-radius:8px;padding:10px;font-size:15px}
 .vendor-row.pass{display:block}.pass-buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}.pass-buttons select{width:auto;margin:0;padding:6px}.pass-buttons button{margin-top:0}
 
-form.dm-row{position:relative}.thread .media{display:block;max-width:100%;max-height:240px;border-radius:8px;margin-top:4px}.thread audio.media{width:100%}.thread .media.sticker{max-height:120px}
+form.dm-row{position:relative}.thread .media{display:block;max-width:100%;max-height:240px;border-radius:8px;margin-top:4px}.thread audio.media{width:100%}.thread .media.sticker{max-height:120px}.seen{font-size:12px;text-align:right}
