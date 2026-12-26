@@ -368,3 +368,4 @@ fieldset.leaders{border:1px solid var(--line);border-radius:8px;margin:0 0 12px;
 @media (max-width:600px){.leader-row{grid-template-columns:1fr 1fr}}
 .code-help{margin:-4px 0 12px;font-size:14px}
 .ask-dev{margin:0 0 12px;border:2px solid var(--red);border-radius:8px;padding:10px;font-size:15px}
+.vendor-row.pass{display:block}.pass-buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}.pass-buttons select{width:auto;margin:0;padding:6px}.pass-buttons button{margin-top:0}
