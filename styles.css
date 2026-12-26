@@ -386,3 +386,21 @@ a.btn.quiet{background:none;border:1px solid var(--line)}
 @media (max-width:360px){header{column-gap:5px}header .brand{font-size:14px;gap:5px}.menu-btn{padding:8px 6px;gap:4px}.inbox-btn,.dm-btn{padding:8px 6px}}
 .closed-note{display:none}dialog.closed .closed-note{display:block;text-align:center;color:#9aa1b1}
 .shop-news{margin-bottom:14px}
+.sport-head{flex:none;min-width:0}
+.room-tabs.sports{overflow-x:auto}
+.room-tabs.sports button{flex:none;font-size:15px}
+.sport-bar{display:flex;gap:6px;margin:0 0 8px;align-items:center}
+.sport-bar button{margin:0;padding:6px 16px}
+.sport-bar select{margin:0;width:auto;min-width:0;padding:6px 8px}
+.scores{display:flex;gap:8px;overflow-x:auto;margin:0 0 8px;align-items:stretch}
+.game{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:13px;line-height:1.35}
+.scores .game{flex:none;width:200px;max-height:132px;overflow-y:auto}
+.game.live{border-color:var(--red)}
+.game-title,.game-when,.game-tv{color:#9aa1b1;font-size:12px}
+.game.live .game-when{color:#ff5a5a}
+.game-line{display:flex;justify-content:space-between;gap:8px}
+.games{display:grid;gap:6px}
+#main>.game,#main>div>.game{margin-bottom:6px}
+body.kb.chat-page .scores,body.kb.chat-page .sport-bar{display:none}
+@media (max-width:600px){.room-tabs.sports{gap:2px}.room-tabs.sports button{flex:1 1 auto;font-size:11px;padding:7px 2px;border-left-width:2px}.scores .game{max-height:112px}}
+@media (max-height:600px){.scores .game{max-height:84px}}
