@@ -404,3 +404,5 @@ a.btn.quiet{background:none;border:1px solid var(--line)}
 body.kb.chat-page .scores,body.kb.chat-page .sport-bar{display:none}
 @media (max-width:600px){.room-tabs.sports{gap:2px}.room-tabs.sports button{flex:1 1 auto;font-size:11px;padding:7px 2px;border-left-width:2px}.scores .game{max-height:112px}}
 @media (max-height:600px){.scores .game{max-height:84px}}
+.game-line.won{color:#ffc933;font-weight:700}
+@media (max-width:600px){.sport-bar button{padding:6px 10px}.sport-bar select{flex:1}}
