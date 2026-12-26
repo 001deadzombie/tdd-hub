@@ -46,7 +46,6 @@ form.row input{margin:0}
 dialog{background:var(--card);color:var(--text);border:2px solid var(--red);border-radius:12px;max-width:420px;width:92%}
 #toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#fff;color:#000;padding:10px 16px;border-radius:8px;font-weight:700;display:none;z-index:9}
 .title{display:inline-block;background:var(--red);border-radius:4px;padding:0 6px;margin-right:6px;font-size:12px;font-weight:900;text-transform:uppercase}
-.title.title-founder{background:#7a2fd6;color:#fff}
 .emojis{display:flex;flex-wrap:wrap;gap:4px;max-height:140px;overflow-y:auto;margin:6px 0 10px}
 .emojis[hidden]{display:none}
 .emojis button{font-size:22px;padding:4px 8px}
@@ -274,24 +273,25 @@ body.chat-page .chat-col .suggest{flex:none;flex-wrap:nowrap;overflow-x:auto;mar
 body.chat-page .chat-col .suggest button{flex:none}
 body.chat-page .chat-col .suggest[hidden]{display:none}
 /* The ✉️ drop-down */
-.inbox-panel{position:fixed;z-index:25;width:min(calc(100vw - 16px),420px);max-height:min(70dvh,560px);overflow-y:auto;background:#111;border:1px solid var(--red);border-radius:12px;padding:10px;box-shadow:0 12px 30px rgba(0,0,0,.65);transform-origin:top left;animation:drop .2s ease-out}
+.inbox-panel{position:fixed;z-index:25;width:min(calc(100vw - 16px),420px);max-height:min(70dvh,560px);overflow-y:auto;background:#111;border:1px solid var(--red);border-radius:12px;padding:10px;box-shadow:0 12px 30px rgba(0,0,0,.65);transform-origin:top left;animation:drop .14s ease-out}
 .inbox-panel h3{margin:4px 0 8px;font-size:15px}
 .inbox-panel.gone{opacity:0;transform:translateY(-8px) scale(.97);pointer-events:none;transition:opacity .18s,transform .18s}
 /* Smooth movement around the app */
 @keyframes drop{from{opacity:0;transform:translateY(-10px) scale(.96)}}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}}
 @keyframes fade{from{opacity:0}}
-header nav{transform-origin:top left;transition:opacity .18s ease,transform .18s ease,display .18s allow-discrete}
+header nav{transform-origin:top left;transition:opacity .13s ease,transform .13s ease,display .13s allow-discrete}
 header nav[hidden]{opacity:0;transform:translateY(-10px) scale(.96)}
 @starting-style{header nav:not([hidden]){opacity:0;transform:translateY(-10px) scale(.96)}}
 .menu-btn .arrow{transition:transform .2s ease}
 button,.btn,input,select,textarea{transition:background-color .15s,border-color .15s,color .15s,opacity .15s,transform .1s}
 button:active,.btn:active{transform:scale(.97)}
-main.enter{animation:rise .25s ease-out}
-main.enter .card{animation:rise .3s ease-out}
-dialog[open]{animation:rise .2s ease-out}
-dialog::backdrop{animation:fade .2s ease-out}
-details[open]>:not(summary){animation:rise .2s ease-out}
+main.enter{animation:page .14s ease-out}
+@keyframes page{from{opacity:.35;transform:translateY(5px)}}
+main.waiting{display:none}
+dialog[open]{animation:rise .14s ease-out}
+dialog::backdrop{animation:fade .14s ease-out}
+details[open]>:not(summary){animation:rise .14s ease-out}
 .emojis:not([hidden]),.suggest:not([hidden]),.dm-alert,.hover-bar{animation:fade .18s ease-out}
 .msg{transition:background-color .15s}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}.banner span{animation-duration:20s !important}}
@@ -408,3 +408,23 @@ body.kb.chat-page .scores,body.kb.chat-page .sport-bar{display:none}
 @media (max-width:600px){.sport-bar button{padding:6px 10px}.sport-bar select{flex:1}}
 .roles-pick{border:1px solid #444;border-radius:8px;margin:8px 0;padding:4px 12px}
 .roles-pick legend{font-weight:700}
+
+/* Taps answer at once: no waiting to see if it was a double tap. */
+button,a,summary,label,select,input{touch-action:manipulation}
+/* The team picture sits on its own layer, so scrolling doesn't redraw it. */
+body::before,#fx{will-change:transform}
+/* Shared photos, videos and audio */
+.shared{max-width:360px}
+.shared-tools{display:flex;gap:6px;flex-wrap:wrap}
+.msg .shared-tools button{margin:6px 0 0;padding:5px 10px;font-size:13px}
+dialog.viewer video{display:block;margin:0 auto;width:100%;max-width:100%;max-height:75dvh;border-radius:8px;background:#000}
+/* Roles */
+.role-row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.role-row>div:first-child{min-width:0}
+.role-tools{display:flex;gap:6px;flex:none}
+.role-tools button.small{margin:0;padding:7px 10px;font-size:13px}
+@media (max-width:600px){.role-row{flex-wrap:wrap}.role-row>div:first-child{flex:1 1 100%}}
+.role-sample{font-size:20px}
+.power{align-items:flex-start}
+.power input{margin-top:4px;flex:none}
+.power span{display:block}
