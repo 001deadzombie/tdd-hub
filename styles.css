@@ -406,3 +406,5 @@ body.kb.chat-page .scores,body.kb.chat-page .sport-bar{display:none}
 @media (max-height:600px){.scores .game{max-height:84px}}
 .game-line.won{color:#ffc933;font-weight:700}
 @media (max-width:600px){.sport-bar button{padding:6px 10px}.sport-bar select{flex:1}}
+.roles-pick{border:1px solid #444;border-radius:8px;margin:8px 0;padding:4px 12px}
+.roles-pick legend{font-weight:700}
