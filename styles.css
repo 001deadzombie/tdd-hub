@@ -230,11 +230,11 @@ body.chat-page form.row button{flex:none}
 form.row .more,.more-menu{display:none}
 @media (max-width:600px),(pointer:coarse) and (max-height:500px){
   body.chat-page form.row{position:relative}
-  body.chat-page form.row .extra{display:none}
-  body.chat-page form.row .more{display:block;font-size:20px;padding:6px 14px}
+  body.chat-page form.row .extra,form.dm-row .extra{display:none}
+  body.chat-page form.row .more,form.dm-row .more{display:block;font-size:20px;padding:6px 14px}
   .more-menu{display:flex;flex-direction:column;gap:2px;position:absolute;left:0;bottom:calc(100% + 6px);z-index:5;background:#111;border:1px solid var(--red);border-radius:10px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.6)}
   .more-menu[hidden]{display:none}
-  body.chat-page form.row .more-menu button{text-align:left;border-color:transparent;padding:10px 12px}
+  body.chat-page form.row .more-menu button,form.dm-row .more-menu button{text-align:left;border-color:transparent;padding:10px 12px}
 }
 .msg,.msg-line{-webkit-touch-callout:none}
 @media (pointer:coarse){.msg,.msg-line{-webkit-user-select:none;user-select:none}}
@@ -369,3 +369,5 @@ fieldset.leaders{border:1px solid var(--line);border-radius:8px;margin:0 0 12px;
 .code-help{margin:-4px 0 12px;font-size:14px}
 .ask-dev{margin:0 0 12px;border:2px solid var(--red);border-radius:8px;padding:10px;font-size:15px}
 .vendor-row.pass{display:block}.pass-buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}.pass-buttons select{width:auto;margin:0;padding:6px}.pass-buttons button{margin-top:0}
+
+form.dm-row{position:relative}.thread .media{display:block;max-width:100%;max-height:240px;border-radius:8px;margin-top:4px}.thread audio.media{width:100%}.thread .media.sticker{max-height:120px}
