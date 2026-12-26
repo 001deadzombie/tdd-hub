@@ -450,9 +450,7 @@ button.swatch[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 2px #000 ins
 a.btn.small{padding:7px 10px;font-size:13px;color:var(--text)}
 .social-post a.btn.small{padding:2px 8px;font-size:12px;margin-left:8px;font-weight:700}
 @media (max-width:480px){.vendor-row.tool:has(.account){flex-wrap:wrap}}
-/* Reading at an easy pace */
-li{transition:opacity .4s}
-li.later{opacity:0}
+/* Tour and rules */
 .tour-bar{height:4px;background:var(--line);border-radius:2px;margin-bottom:10px;overflow:hidden}
 .tour-bar span{display:block;height:100%;background:var(--red)}
 .walk li,.terms li{font-size:17px;line-height:1.5}
