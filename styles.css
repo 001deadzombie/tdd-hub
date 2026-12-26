@@ -514,3 +514,16 @@ dialog.easy .step-pic svg{margin:0 auto;width:min(100%,220px)}
 .fav-off{margin:10px 0 0}
 .fav-names{display:flex;flex-wrap:wrap;gap:6px;max-height:300px;overflow-y:auto}
 .fav-names button{margin:0;padding:6px 10px;font-weight:400;white-space:normal;text-align:left}
+/* Pop-up messages, covered discount codes, guest login and photos */
+.popup{text-align:center;max-width:480px}.popup .pre{font-size:17px;line-height:1.5;text-align:left;max-height:55dvh;overflow-y:auto}
+.popup h2{border:0;padding:0}
+.held-code{position:relative;display:flex;align-items:center;justify-content:center;width:100%;min-height:76px;margin:0 0 8px;padding:10px;background:#000;border:2px dashed #555;border-radius:10px;overflow:hidden;white-space:normal;-webkit-user-select:none;user-select:none;touch-action:none}
+.held-code .cover{color:#bbb;font-weight:700}
+.held-code.open{border:2px solid var(--red)}
+.held-code .real{position:relative;font-size:24px;font-weight:900;color:#fff;overflow-wrap:anywhere;text-shadow:0 0 4px #000}
+.held-code .marks{position:absolute;inset:-40% -30%;display:flex;flex-direction:column;justify-content:space-around;transform:rotate(-14deg);pointer-events:none}
+.held-code .marks i{white-space:pre;font-style:normal;font-size:12px;font-weight:700;color:rgba(255,201,51,.6)}
+@media print{.held-code{visibility:hidden}}
+.guest-who{margin:0 0 12px}
+.guest-photo{margin:0 0 8px}
+.guest-pic .media{max-height:260px}
