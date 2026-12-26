@@ -431,3 +431,29 @@ dialog.viewer video{display:block;margin:0 auto;width:100%;max-width:100%;max-he
 .swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:8px;margin:8px 0 12px}
 button.swatch{height:40px;padding:0;margin:0;border:2px solid transparent;border-radius:8px}
 button.swatch[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 2px #000 inset}
+/* Socials */
+.social-feed{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));align-items:start}
+.social-feed .card{margin:0;min-width:0}
+.social-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:8px;overflow-wrap:anywhere}
+.player{display:block;width:100%;border:0;border-radius:8px;background:#000;margin-bottom:8px}
+.player.tall{aspect-ratio:9/16;max-height:75dvh}
+.player.wide{aspect-ratio:16/9}
+.player.page{height:560px;max-height:80dvh;background:#fff}
+.slides{display:flex;margin-bottom:8px;border-radius:8px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;background:#000}
+.slide{position:relative;flex:0 0 100%;scroll-snap-align:start;display:flex;align-items:center;justify-content:center}
+.slide img,.slide video{display:block;width:100%;max-height:70dvh;object-fit:contain}
+.slide-n{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.7);border-radius:10px;padding:1px 8px;font-size:12px}
+.caption summary{cursor:pointer}
+.caption[open] summary{display:none}
+.account{display:flex;align-items:center;gap:10px;min-width:0;overflow-wrap:anywhere}
+.account-icon{font-size:24px}
+a.btn.small{padding:7px 10px;font-size:13px;color:var(--text)}
+.social-post a.btn.small{padding:2px 8px;font-size:12px;margin-left:8px;font-weight:700}
+@media (max-width:480px){.vendor-row.tool:has(.account){flex-wrap:wrap}}
+/* Reading at an easy pace */
+li{transition:opacity .4s}
+li.later{opacity:0}
+.tour-bar{height:4px;background:var(--line);border-radius:2px;margin-bottom:10px;overflow:hidden}
+.tour-bar span{display:block;height:100%;background:var(--red)}
+.walk li,.terms li{font-size:17px;line-height:1.5}
+.name-help{margin:-4px 0 14px;font-size:14px;line-height:1.4;color:#ffc933}
