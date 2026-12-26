@@ -428,3 +428,6 @@ dialog.viewer video{display:block;margin:0 auto;width:100%;max-width:100%;max-he
 .power{align-items:flex-start}
 .power input{margin-top:4px;flex:none}
 .power span{display:block}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:8px;margin:8px 0 12px}
+button.swatch{height:40px;padding:0;margin:0;border:2px solid transparent;border-radius:8px}
+button.swatch[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 2px #000 inset}
