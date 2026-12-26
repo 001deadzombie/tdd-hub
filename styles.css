@@ -455,3 +455,19 @@ a.btn.small{padding:7px 10px;font-size:13px;color:var(--text)}
 .tour-bar span{display:block;height:100%;background:var(--red)}
 .walk li,.terms li{font-size:17px;line-height:1.5}
 .name-help{margin:-4px 0 14px;font-size:14px;line-height:1.4;color:#ffc933}
+/* Insights */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.tile{background:rgba(18,18,18,.78);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column}
+.tile b{font-size:30px;line-height:1.1}
+.day-bars{position:relative;display:flex;align-items:flex-end;gap:2px;height:120px;margin-top:8px;border-bottom:1px solid #444;border-top:1px dashed var(--line)}
+.bar-top{position:absolute;top:2px;left:2px;font-size:11px;color:var(--dim);pointer-events:none;text-shadow:0 0 3px #000}
+.day-bar{flex:1;height:100%;min-width:0;display:flex;align-items:flex-end;justify-content:center;cursor:pointer}
+.day-bar i{display:block;width:100%;max-width:26px;background:#3987e5;border-radius:4px 4px 0 0}
+.day-bar:hover i{background:#86b6ef}
+.day-ends{display:flex;justify-content:space-between;margin-top:4px}
+.page-bar{display:grid;grid-template-columns:minmax(90px,150px) 1fr auto;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.page-bar i{display:block;height:12px;background:#3987e5;border-radius:0 4px 4px 0}
+.mark{margin-left:8px;font-size:12px;border:1px solid var(--line);border-radius:10px;padding:1px 8px;white-space:nowrap}
+.find-row{display:grid;grid-template-columns:1fr minmax(130px,190px);gap:8px}
+.check-line[hidden]{display:none}
+.gps-limit{display:block;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
