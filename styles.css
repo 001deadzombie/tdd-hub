@@ -384,3 +384,5 @@ a.btn.quiet{background:none;border:1px solid var(--line)}
 .inbox-panel input[type=search]{width:100%;margin:0 0 4px}
 @media (max-width:600px){.dm-btn{padding:8px}}
 @media (max-width:360px){header{column-gap:5px}header .brand{font-size:14px;gap:5px}.menu-btn{padding:8px 6px;gap:4px}.inbox-btn,.dm-btn{padding:8px 6px}}
+.closed-note{display:none}dialog.closed .closed-note{display:block;text-align:center;color:#9aa1b1}
+.shop-news{margin-bottom:14px}
