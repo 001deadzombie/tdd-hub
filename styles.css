@@ -378,3 +378,9 @@ form.dm-row{position:relative}.thread .media{display:block;max-width:100%;max-he
 .wire-pic .zoom img{display:block;width:100%;height:auto;border-radius:8px}
 .wire-pic figcaption{margin:8px 0;font-size:16px;text-align:left}
 a.btn.quiet{background:none;border:1px solid var(--line)}
+.dm-btn{order:2;position:relative;flex:none;padding:8px 10px}
+.dm-btn .count{position:absolute;top:-6px;right:-6px;background:var(--red);color:#fff;border-radius:999px;font-size:11px;padding:0 6px}
+.inbox-panel h4{margin:10px 0 6px;font-size:12px;text-transform:uppercase;color:#9aa1b1}
+.inbox-panel input[type=search]{width:100%;margin:0 0 4px}
+@media (max-width:600px){.dm-btn{padding:8px}}
+@media (max-width:360px){header{column-gap:5px}header .brand{font-size:14px;gap:5px}.menu-btn{padding:8px 6px;gap:4px}.inbox-btn,.dm-btn{padding:8px 6px}}
