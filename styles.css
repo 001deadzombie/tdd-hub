@@ -648,3 +648,17 @@ dialog.viewer.big>.zoom-bar{grid-column:2}
 .sale-pic.demo{display:flex;align-items:center;justify-content:center;font-size:52px;aspect-ratio:16/10;background:linear-gradient(135deg,#2b0a0a,#111)}
 @media (max-width:600px){.sale-find select{flex:1 1 40%;min-width:0}}
 .sample.deals .sale-card h4{text-transform:none;color:#fff;letter-spacing:normal;font-size:14px}
+
+/* Bugs and suggestions */
+.feedback{border-left:4px solid #555}
+.feedback.l4{border-left-color:#ff2d20}.feedback.l3{border-left-color:#ff9d2e}.feedback.l2{border-left-color:#3ea6ff}
+.feedback h3{margin:8px 0 4px;overflow-wrap:anywhere}
+.labels{display:flex;flex-wrap:wrap;gap:6px}
+.label{background:#2a2a2a;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:700}
+.label.l4{background:#c40500;color:#fff}.label.l3{background:#ff9d2e;color:#000}.label.l2{background:#1b4f7a}
+.label.s-new{background:#5b2b8a}.label.s-working{background:#7a5b00}.label.s-done{background:#1f7a3d}
+.feedback .answer{background:#11261a;border-radius:8px;padding:8px 10px}
+.feedback details{margin:8px 0}
+.feed-tools{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.feed-tools select{width:auto;flex:1 1 140px;margin:0;padding:7px 8px;font-size:14px}
+.feed-tools .small{margin:0;padding:8px 10px}
