@@ -25,7 +25,11 @@ input,textarea,select{font:inherit;width:100%;background:#000;color:var(--text);
 input:focus,textarea:focus,select:focus{outline:2px solid var(--red)}
 .card{background:rgba(18,18,18,.78);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}
 .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
-.grid .card{margin:0}
+.grid .card{margin:0;min-width:0}
+.grid .card .btn,.grid .card button{max-width:100%;white-space:normal;overflow-wrap:break-word}
+.sale>button,.sale>p>.btn{width:100%;text-align:center;margin:0 0 8px}
+.sale>p:has(>.btn){margin:8px 0 0}
+.sale>.dim{margin-bottom:8px}
 .grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
 .dim{color:var(--dim);font-size:13px}
 .pre{white-space:pre-wrap;overflow-wrap:anywhere}
