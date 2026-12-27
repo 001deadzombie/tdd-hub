@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Team Defiant Decibels Hub</title></head>
+<body style="background:#0a0a0a;color:#eee;font:17px system-ui,sans-serif;padding:24px">Going back to the hub...
+<script>
+// TikTok sends the Developer here after signing in. The answer is handed to the hub, which checks it.
+var q = new URLSearchParams(location.search);
+try { sessionStorage.setItem("tdd-tiktok", JSON.stringify({ code: q.get("code"), state: q.get("state"), error: q.get("error") })); } catch (e) {}
+location.replace("./");
+</script></body></html>
