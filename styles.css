@@ -338,7 +338,8 @@ body.has-fx .copyright{color:#fff;background:rgba(0,0,0,.6);border-radius:6px;pa
 /* Phones: chat pages never scroll as a whole, only the messages do. */
 @media (pointer:coarse),(max-width:800px){
   html:has(body.chat-page){overflow:hidden;overscroll-behavior:none}
-  body.chat-page{position:fixed;top:0;left:0;right:0;height:var(--app-h,100dvh);overscroll-behavior:none}
+  body.chat-page{position:fixed;inset:0;height:auto;overscroll-behavior:none}
+  body.kb.chat-page{bottom:auto;height:var(--app-h,100%)}
   body.chat-page .log{overscroll-behavior:contain}
 }
 body.kb .copyright{display:none}
@@ -613,3 +614,30 @@ img.team-emoji{display:inline-block;width:1.5em;height:1.5em;max-width:none;obje
 .sale-tools .mine{border-color:#ffc933}
 @media (max-width:600px){.sale-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.sale-card{padding:8px}.sale-tools .small{flex:1 1 100%;text-align:center;box-sizing:border-box}}
 @media (max-width:600px){.sale-tabs{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;margin-right:-16px;padding:0 16px 6px 0;scrollbar-width:thin}.sale-tabs>button{flex:none}}
+
+/* Links in writing, and the preview under a chat message */
+a.url{color:#4da3ff;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+a.url:hover{color:#8cc4ff}
+.link-slot{max-width:min(100%,420px);margin-top:6px}
+.link-card{background:#16181c;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:8px;padding:9px 11px;text-align:left}
+.link-site{font-size:12px;color:#a9adb5}
+.link-title{display:block;color:#4da3ff;font-weight:700;text-decoration:none;margin:2px 0;overflow-wrap:anywhere}
+.link-title:hover{text-decoration:underline}
+.link-about{font-size:14px;color:#d6d8dc;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.msg .link-art{display:block;position:relative;width:100%;margin:8px 0 0;padding:0;border:0;border-radius:6px;background:#000;aspect-ratio:16/9;overflow:hidden}
+.link-pic{display:block;width:100%;height:100%;object-fit:cover}
+.link-pic.only{width:auto;height:auto;max-width:100%;max-height:300px;border-radius:8px}
+.link-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:rgba(225,6,0,.92);color:#fff;font-size:24px;line-height:58px;text-align:center;padding-left:4px;box-sizing:border-box}
+.link-card .player{margin:8px 0 0}
+
+/* Big pictures on a computer: zoom and move */
+dialog.viewer.big{width:95vw;height:95dvh;max-width:95vw;box-sizing:border-box}
+dialog.viewer.big[open]{display:grid;grid-template-rows:minmax(0,1fr) auto auto;grid-template-columns:1fr auto auto auto 1fr;justify-items:center;align-items:center;gap:8px}
+.zoom-stage{grid-column:1/-1;width:100%;height:100%;overflow:hidden;display:flex;align-items:center;justify-content:center;touch-action:none;user-select:none;-webkit-user-select:none}
+dialog.viewer .zoom-stage img{max-width:100%;max-height:100%;margin:0;cursor:zoom-in}
+dialog.viewer .zoom-stage.in,dialog.viewer .zoom-stage.in img{cursor:grab}
+dialog.viewer .zoom-stage.moving,dialog.viewer .zoom-stage.moving img{cursor:grabbing}
+dialog.viewer.big>p{grid-column:1/-1;margin:0}
+dialog.viewer.big>.zoom-bar{grid-column:2}
+.zoom-bar{display:inline-flex;align-items:center;gap:6px;cursor:default}
+.zoom-size{min-width:52px;text-align:center;font-variant-numeric:tabular-nums}
