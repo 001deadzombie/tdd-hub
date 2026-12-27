@@ -568,7 +568,21 @@ body.chat-page .chat-col .emojis.emoji-pick{max-height:min(360px,60%);height:360
 @media (hover:none){.emoji-said{display:none}}
 dialog.menu.at.picking{width:min(360px,calc(100vw - 16px));max-width:none}
 dialog.menu.at .emojis.emoji-pick{height:min(320px,50dvh)}
-.emoji-box{max-height:290px}
+.emoji-box{max-height:290px;overscroll-behavior:contain}
 /* Private chats: the messages make room, so the writing box stays in view */
 dialog.sale-thread:has(.emoji-pick:not([hidden])) .thread{height:16dvh;min-height:0;max-height:16dvh}
 dialog.sale-thread .emojis.emoji-pick{height:min(300px,38dvh)}
+/* Team emojis */
+img.team-emoji{display:inline-block;width:1.5em;height:1.5em;max-width:none;object-fit:contain;vertical-align:-.4em;margin:0 1px;border:0;border-radius:0;background:none}
+.jumbo{font-size:38px;line-height:1.25}
+.jumbo img.team-emoji{width:52px;height:52px;vertical-align:middle}
+.jumbo .dim,.jumbo small{font-size:12px}
+.emoji-grid img.team-emoji{width:28px;height:28px;margin:0;vertical-align:middle}
+.emoji-box img.team-emoji{width:26px;height:26px;margin:0}
+.msg .reacts button img.team-emoji{width:20px;height:20px;vertical-align:-5px}
+.react-tip .big img.team-emoji{width:40px;height:40px}
+.emoji-look{display:flex;align-items:center;gap:12px;font-size:28px}
+.emoji-look[hidden]{display:none}
+.emoji-look b{font-size:16px}
+.emoji-row{display:flex;align-items:center;gap:12px;font-size:16px}
+.emoji-row img.team-emoji{width:36px;height:36px}
