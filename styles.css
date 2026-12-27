@@ -662,3 +662,8 @@ dialog.viewer.big>.zoom-bar{grid-column:2}
 .feed-tools{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .feed-tools select{width:auto;flex:1 1 140px;margin:0;padding:7px 8px;font-size:14px}
 .feed-tools .small{margin:0;padding:8px 10px}
+
+/* Double tap reaction */
+.tap-picks{display:flex;flex-wrap:wrap;gap:8px}
+.tap-picks button{min-width:48px;font-size:18px;padding:8px 10px}
+.quick-tap #dm .msg{touch-action:manipulation}
