@@ -641,3 +641,10 @@ dialog.viewer.big>p{grid-column:1/-1;margin:0}
 dialog.viewer.big>.zoom-bar{grid-column:2}
 .zoom-bar{display:inline-flex;align-items:center;gap:6px;cursor:default}
 .zoom-size{min-width:52px;text-align:center;font-variant-numeric:tabular-nums}
+
+/* The try-it Site Sales on the Guest Page */
+.sample.deals{margin-top:12px}
+.sample.deals .sale-card{background:#141414}
+.sale-pic.demo{display:flex;align-items:center;justify-content:center;font-size:52px;aspect-ratio:16/10;background:linear-gradient(135deg,#2b0a0a,#111)}
+@media (max-width:600px){.sale-find select{flex:1 1 40%;min-width:0}}
+.sample.deals .sale-card h4{text-transform:none;color:#fff;letter-spacing:normal;font-size:14px}
