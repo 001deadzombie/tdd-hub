@@ -548,3 +548,27 @@ header.busy::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;wi
 .code-note{display:flex;flex-direction:column;gap:2px;text-align:left;border:1px solid #2f8f4e;border-radius:10px;padding:10px 14px;background:rgba(0,0,0,.6);font-size:15px}
 .code-note[hidden]{display:none}
 .code-note.on{border-color:var(--red)}
+.theme-picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.theme-pick{display:flex;flex-direction:column;gap:4px;text-align:left;white-space:normal;padding:12px 14px}
+.theme-pick span{font-weight:400;font-size:14px;line-height:1.35}
+/* The emoji picker */
+.emojis.emoji-pick{display:flex;flex-direction:column;flex-wrap:nowrap;gap:6px;max-height:none;height:320px;overflow:hidden}
+.emojis.emoji-pick[hidden]{display:none}
+body.chat-page .chat-col .emojis.emoji-pick{max-height:min(360px,60%);height:360px;overflow:hidden}
+.emoji-top{display:flex;gap:6px;align-items:center}
+.emoji-top input{flex:1;min-width:0;margin:0}
+.emoji-jump{display:flex;gap:2px;overflow-x:auto;flex:none;scrollbar-width:none}
+.emojis .emoji-jump button{flex:1 0 auto;font-size:17px;padding:3px;border-color:transparent}
+.emoji-grid{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;position:relative}
+.emoji-grid section{content-visibility:auto;contain-intrinsic-size:auto calc(var(--rows)*42px + 24px)}
+.emoji-grid .cells{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr))}
+.emojis .emoji-grid .cells button{font-size:24px;line-height:1;padding:7px 0;border-color:transparent;background:none;margin:0;transition:none}
+.emojis .emoji-grid .cells button:hover,.emojis .emoji-grid .cells button:focus-visible{background:#333}
+.emoji-said{font-size:12px;height:18px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;flex:none}
+@media (hover:none){.emoji-said{display:none}}
+dialog.menu.at.picking{width:min(360px,calc(100vw - 16px));max-width:none}
+dialog.menu.at .emojis.emoji-pick{height:min(320px,50dvh)}
+.emoji-box{max-height:290px}
+/* Private chats: the messages make room, so the writing box stays in view */
+dialog.sale-thread:has(.emoji-pick:not([hidden])) .thread{height:16dvh;min-height:0;max-height:16dvh}
+dialog.sale-thread .emojis.emoji-pick{height:min(300px,38dvh)}
