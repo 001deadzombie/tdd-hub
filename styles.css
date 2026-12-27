@@ -676,3 +676,13 @@ dialog.viewer.big>.zoom-bar{grid-column:2}
 .tap-picks{display:flex;flex-wrap:wrap;gap:8px}
 .tap-picks button{min-width:48px;font-size:18px;padding:8px 10px}
 .quick-tap #dm .msg{touch-action:manipulation}
+
+/* Badges and tags beside names */
+.clan{font-weight:900;letter-spacing:.03em;margin-right:5px}
+.badges{display:inline-flex;gap:3px;margin-left:5px;flex:none;vertical-align:baseline;font-weight:400}
+.badge-icon{cursor:help;font-size:.95em;line-height:1}
+.badge-icon img{height:1.2em;width:1.2em;object-fit:contain;vertical-align:-.2em}
+.member-name .badges{margin-left:5px}
+.badge-list{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.badge-list span{border:1px solid var(--line);border-radius:12px;padding:2px 10px;font-size:13px}
+.badge-pick{font-size:28px;vertical-align:middle}
