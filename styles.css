@@ -541,3 +541,6 @@ header.busy::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;wi
 /* Members, one group per role */
 .role-head{margin:18px 0 8px;display:flex;align-items:center;gap:8px}
 .role-head .count-in{font-size:13px;color:#ddd;border:1px solid var(--line);border-radius:12px;padding:0 8px}
+.send-row{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between}
+.send-buttons{display:flex;flex-wrap:wrap;gap:8px}
+.send-buttons button.small,.send-buttons a.btn{margin:0;padding:8px 12px;font-size:14px;line-height:1.3}
