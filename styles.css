@@ -586,3 +586,30 @@ img.team-emoji{display:inline-block;width:1.5em;height:1.5em;max-width:none;obje
 .emoji-look b{font-size:16px}
 .emoji-row{display:flex;align-items:center;gap:12px;font-size:16px}
 .emoji-row img.team-emoji{width:36px;height:36px}
+/* Site Sales */
+.sale-tabs .count-in{margin-left:6px;font-size:12px;font-weight:600;background:#1f7a3d;border-radius:10px;padding:1px 7px}
+.store-top{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+.store-top h3{margin:0 0 4px}
+.store-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.store-tools button.small,.sale-tools .small{margin:0;padding:7px 10px;font-size:13px;line-height:1.3}
+.sale-find{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.sale-find input[type=search]{flex:1 1 220px;min-width:0;margin:0}
+.sale-find select{width:auto;margin:0}
+.sale-find .check-line{margin:0;white-space:nowrap}
+.sale-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-bottom:12px}
+.sale-card{display:flex;flex-direction:column;gap:6px;margin:0;padding:10px;position:relative;content-visibility:auto;contain-intrinsic-size:auto 360px}
+.sale-pic{display:block;aspect-ratio:1;background:#fff;border-radius:8px;overflow:hidden}
+.sale-pic img{width:100%;height:100%;object-fit:contain;display:block}
+.sale-tags{position:absolute;left:16px;top:16px;display:flex;flex-wrap:wrap;gap:4px}
+.sale-tag{background:#333;color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:2px 7px}
+.sale-tag.off{background:#c40500}
+.sale-tag.new{background:#1f7a3d}
+.sale-card h4{margin:2px 0 0;font-size:14px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.sale-price{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.sale-price b{font-size:19px}
+.sale-price s{color:var(--dim)}
+.sale-card.gone .sale-pic{opacity:.45}
+.sale-tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
+.sale-tools .mine{border-color:#ffc933}
+@media (max-width:600px){.sale-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.sale-card{padding:8px}.sale-tools .small{flex:1 1 100%;text-align:center;box-sizing:border-box}}
+@media (max-width:600px){.sale-tabs{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;margin-right:-16px;padding:0 16px 6px 0;scrollbar-width:thin}.sale-tabs>button{flex:none}}
