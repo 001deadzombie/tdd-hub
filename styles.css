@@ -286,8 +286,8 @@ header nav[hidden]{opacity:0;transform:translateY(-10px) scale(.96)}
 .menu-btn .arrow{transition:transform .2s ease}
 button,.btn,input,select,textarea{transition:background-color .15s,border-color .15s,color .15s,opacity .15s,transform .1s}
 button:active,.btn:active{transform:scale(.97)}
-main.enter{animation:page .14s ease-out}
-@keyframes page{from{opacity:.35;transform:translateY(5px)}}
+main.enter{animation:page .12s ease-out}
+@keyframes page{from{opacity:.6;transform:translateY(3px)}}
 main.waiting{display:none}
 dialog[open]{animation:rise .14s ease-out}
 dialog::backdrop{animation:fade .14s ease-out}
@@ -527,3 +527,17 @@ dialog.easy .step-pic svg{margin:0 auto;width:min(100%,220px)}
 .guest-who{margin:0 0 12px}
 .guest-photo{margin:0 0 8px}
 .guest-pic .media{max-height:260px}
+/* Coming from slow internet */
+header.busy::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:35%;background:var(--red);animation:busy 1s ease-in-out infinite}
+@keyframes busy{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
+/* Messages on their way */
+.msg.sending .words,.msg.sending .pre{opacity:.7}
+.send-state{font-size:12px}
+.send-state.failed{color:#ff9a8f;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+/* Who reacted */
+.react-tip{position:fixed;z-index:60;max-width:240px;max-height:50vh;overflow:hidden;background:var(--card);border:1px solid var(--red);border-radius:10px;padding:8px 12px;box-shadow:0 4px 14px rgba(0,0,0,.6);pointer-events:none;font-size:14px;animation:fade .12s ease-out}
+.react-tip .big{font-size:22px}
+.msg .reacts button{-webkit-touch-callout:none;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+/* Members, one group per role */
+.role-head{margin:18px 0 8px;display:flex;align-items:center;gap:8px}
+.role-head .count-in{font-size:13px;color:#ddd;border:1px solid var(--line);border-radius:12px;padding:0 8px}
