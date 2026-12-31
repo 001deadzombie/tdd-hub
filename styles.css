@@ -719,3 +719,11 @@ dialog.viewer.big>.zoom-bar{grid-column:2}
   .subtabs.tool-tabs button{padding-left:6px;padding-right:6px}
   body:not(.chat-page) .copyright{position:static;width:max-content;max-width:100%;margin:0 8px 0 auto;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
 }
+/* Members: search and favorites */
+.member-find{width:100%;max-width:420px;margin:0 0 8px}
+.member-spot{position:relative;display:flex;min-width:0}
+.member-spot[hidden]{display:none}
+.member-spot .member-tile{flex:1;min-width:0}
+.member-spot button.fav-star{position:absolute;top:2px;right:2px;margin:0;width:40px;height:40px;padding:0;border:0;background:none;box-shadow:none;color:#bbb;font-size:24px;line-height:1}
+.member-spot button.fav-star.on{color:#ffc933;background:none}
+.member-grid.none::after{content:"No one by that name.";grid-column:1/-1;color:#bbb}
