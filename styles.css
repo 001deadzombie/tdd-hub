@@ -727,3 +727,11 @@ dialog.viewer.big>.zoom-bar{grid-column:2}
 .member-spot button.fav-star{position:absolute;top:2px;right:2px;margin:0;width:40px;height:40px;padding:0;border:0;background:none;box-shadow:none;color:#bbb;font-size:24px;line-height:1}
 .member-spot button.fav-star.on{color:#ffc933;background:none}
 .member-grid.none::after{content:"No one by that name.";grid-column:1/-1;color:#bbb}
+/* Ric's Server Downloads */
+.ric-on{color:#2ee66b;font-weight:700}.ric-off{color:#ff4d42;font-weight:700}
+.ric-file{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.ric-file:first-child{border-top:0}
+.ric-name{flex:1 1 180px;min-width:0;overflow-wrap:anywhere}
+.ric-file button,.ric-file a.btn{margin:0;padding:8px 12px;font-size:14px}
+.ric-spot{flex:1 0 100%}.ric-spot:empty{display:none}
+.ric-spot audio,.ric-spot video,.ric-spot img{width:100%;max-height:60vh;object-fit:contain}
